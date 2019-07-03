@@ -2,7 +2,8 @@ Welcome to the Git_Training_2019 wiki!
 
 ## When
 
-9th of July 2019
+* Tuesday 9th July
+* Friday 13th September
 
 ## Where
 
@@ -14,13 +15,13 @@ ZICER Building room 0.01, University of East Anglia (access from the street or f
 
 You will need to bring a laptop to UEA for the Git training course. Before the course please make sure to install the [git software](https://git-scm.com/download/). You won't need administrator rights to install
 
-The course will focus on using git commands from the command line. We will also Demonstrate how to use [GitHub Desktop](https://desktop.github.com/), which is a graphical user interface specifically desinged to interface with repositories on the Github.com (macOS and Windows only). Install this package if you think that you might prefer to use a GUI after the course.
+The course will focus on using git commands from the command line. We will also demonstrate how to use [GitHub Desktop](https://desktop.github.com/), which is a graphical user interface specifically desinged to interface with repositories on Github (macOS and Windows only). Install this package if you think that you might prefer to use a GUI after the course.
 
 If you are an RStudio user it is possible to do basic git operatons from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
 
 ## Github Account
 
-Create a [free account](https://github.com/pricing) on GitHub.
+Create a [free account](https://github.com/pricing) on GitHub. This will allow you to create private or public repositories or you own code.
 
 ## WiFi access
 
