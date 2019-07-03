@@ -21,4 +21,4 @@ ZICER Building room 0.01, University of East Anglia. You can access access from 
 
 ## Before the Course
 
-Please see instructions [[https://github.com/CefasRepRes/Git_Training_2019/wiki/Before_the_course][here]] on things to do in preparation for the course. 
+Please see instructions [here](https://github.com/CefasRepRes/Git_Training_2019/wiki/Before-the-course) on things to do in preparation for the course. 
