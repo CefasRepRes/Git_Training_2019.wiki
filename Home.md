@@ -18,6 +18,10 @@ The course will focus on using git commands from the command line. We will also 
 
 If you are an RStudio user it is possible to do basic git operatons from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
 
+## Github Account
+
+Create a [free account](https://github.com/pricing) on GitHub.
+
 ## WiFi access
 
 If you don't have and eduroam account to access the WiFi at the UEA, then as an alternative it is better to create an accout with [Sky WiFi](https://service.thecloud.net/) which is also available on capus. The SSID is "_The Cloud".
