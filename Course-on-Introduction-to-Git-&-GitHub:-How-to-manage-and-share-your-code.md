@@ -1,4 +1,11 @@
-Welcome to the Git_Training_2019 wiki!
+## What
+Training course between Cefas and the University of East Anglia. 
+
+Instructors:
+
+* _Dr. Jennifer Graham, Cefas_
+
+* _Dr. Tiago Silva, Cefas_
 
 ## When
 
