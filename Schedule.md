@@ -1,10 +1,10 @@
-The room should be available from 9:00 on the day. 
-
-Each session will have a combination of presentations and practical exercises. 
+The course will run from 10:00 -16:00, however the room should be available from 9:00 on the day. 
 
 Lunch will not be provided, so please plan to bring or buy your own on the day.
 
 ## Outline of the day
+
+Each session will have a combination of presentations and practical exercises. 
 
 * 9:30-10:00 – Available for setup/troubleshooting IT issues 
   * For Cefas attendees, ensure you have access to eduroam or the cloud 
