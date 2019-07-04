@@ -1,8 +1,8 @@
-If you get stuck, there are lots of useful references out there. 
+If you get stuck using git either during or after the course, there are lots of useful references out there. 
 
-Here are a couple of "cheat sheets" you can refer to: 
+Here are a couple of "cheat sheets" you might find useful to refer to: 
 * For [git commands](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf) 
 * For [unix commands](https://www.git-tower.com/learn/git/ebook/en/command-line/appendix/command-line-101)
 
-To find documentation on any git command, use: 
-`git <command> --help`
+To open documentation on any git command, from the command line use: 
+```git <command> --help```
