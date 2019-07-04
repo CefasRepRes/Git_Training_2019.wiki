@@ -3,7 +3,9 @@ To ensure that all runs smoothly on the day, please read and follow this advice 
 
 ## Install software
 
-You will need to bring a laptop to UEA for the Git training course. Before the course please make sure to *install the [git software](https://git-scm.com/download/) on your laptop*. You shouldn't need administrator rights.
+You will need to bring a laptop to UEA for the Git training course. 
+
+Most importantly, please make sure to **install the [git software](https://git-scm.com/download/) on your laptop** before the course. You shouldn't need administrator rights.
 
 In the Windows instalation wizard accept all the default settings except for the default text editor. If you are not familiar with any of the editors choose Notepad++. 
 
