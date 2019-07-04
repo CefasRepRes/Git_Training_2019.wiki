@@ -22,3 +22,9 @@ ZICER Building room 0.01, University of East Anglia. You can access ZICER direct
 ## Before the Course
 
 Please see instructions [here](https://github.com/CefasRepRes/Git_Training_2019/wiki/Before-the-course) on things to do in preparation for the course. 
+
+## On the Day
+
+The course will run from 10:00 - 16:00. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training_2019/wiki/Schedule).
+
+The room will be available from 9:00 on the day. For anyone who needs assistance with software installation or internet access, please plan to arrive by 9:30 at the latest so we can help wherever possible. 
