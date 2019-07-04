@@ -5,4 +5,6 @@ Here are a couple of "cheat sheets" you might find useful to refer to:
 * For [unix commands](https://www.git-tower.com/learn/git/ebook/en/command-line/appendix/command-line-101)
 
 To open documentation on any git command, from the command line use: 
-```git <command> --help```
+```
+git <command> --help
+```
