@@ -17,7 +17,7 @@ Instructors:
 
 ## Where
 
-ZICER Building room 0.01, University of East Anglia. You can access access from Chancellors Drive or from the ENV Social area. See the [campus map](https://www.uea.ac.uk/about/visiting-staying/campus-map).
+ZICER Building room 0.01, University of East Anglia. You can access ZICER directly from Chancellors Drive, or across the bridge from the ENV reception area. See the [campus map](https://www.uea.ac.uk/about/visiting-staying/campus-map).
 
 ## Before the Course
 
