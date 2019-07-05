@@ -9,20 +9,20 @@ Each session will have a combination of presentations and practical exercises.
 * 9:30-10:00 – Available for setup/troubleshooting IT issues 
   * For Cefas attendees, ensure you have access to eduroam or the cloud 
 
-* **10:00-11:00 - Introduction to Git & GitHub** 
+* **10:00-11:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/bfp48qa735g4c44/Introduction_GitHub_1.pptx?dl=0)** 
   * Why use version control, what is Git/GitHub? 
   * Basic Git workflow
 
 * **11:00-11:15: Tea/Coffee**
 
-* **11:15-12:15: Further ways to manage your own projects**  
+* **11:15-12:15: [Further ways to manage your own projects](https://www.dropbox.com/s/px4741q5jnvvnyd/Introduction_GitHub_2.pptx?dl=0)**  
   * When mistakes happen. 
   * Creating branches 
   * Further use of GitHub 
 
 * **12:15-13:15: Lunch**
 
-* **13:15-14:45: How to collaborate?** 
+* **13:15-14:45: [How to collaborate?](https://www.dropbox.com/s/un9is0vujyg4wo4/Introduction_GitHub_3.pptx?dl=0)** 
   * Access permissions  
   * How to clone or fork repositories?
   * Benefits of Organisations
