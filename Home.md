@@ -28,3 +28,9 @@ Please see instructions [here](https://github.com/CefasRepRes/Git_Training_2019/
 The course will run from 10:00 - 16:00. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training_2019/wiki/Schedule).
 
 The room will be available from 9:00 on the day. For anyone who needs assistance with software installation or internet access, please plan to arrive by 9:30 at the latest so we can help wherever possible. 
+
+## After the Course
+
+It would be really useful for you to provide feedback on the course. Did you find it useful? What could be improved next time?  
+
+Please provide your anonymous feedback [here](https://forms.gle/VC8quHGNm7gUSZDJ9).
