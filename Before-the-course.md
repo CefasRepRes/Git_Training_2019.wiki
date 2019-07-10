@@ -9,6 +9,10 @@ Most importantly, please make sure to **install the [git software](https://git-s
 
 In the Windows instalation wizard accept all the default settings except for the default text editor. If you are not familiar with any of the editors choose Notepad++. 
 
+## Important: Test the instalation
+
+git Bash
+
 The course will focus on using git commands from the command line. We will also demonstrate how to use [GitHub Desktop](https://desktop.github.com/), which is a graphical user interface specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only). Install this package if you think that you might prefer to use a GUI after the course.
 
 If you are an RStudio user it is possible to do basic git operations from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
