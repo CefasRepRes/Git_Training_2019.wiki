@@ -1,26 +1,47 @@
 
 To ensure that all runs smoothly on the day, please read and follow this advice on how to prepare for the course and install the necessary software.
 
-## Install software
+## Create a GitHub Account
 
-You will need to bring a laptop to UEA for the Git training course. 
+If you don't yet have one, create a [free account](https://github.com/pricing) on GitHub. This will allow you to create private or public repositories of your own code.
 
-Most importantly, please make sure to **install the [git software](https://git-scm.com/download/) on your laptop** before the course. You shouldn't need administrator rights.
 
-In the Windows instalation wizard accept all the default settings except for the default text editor. If you are not familiar with any of the editors choose Notepad++. 
+## Install git software
 
-## Important: Test the instalation
+You will need to bring a laptop to the Git training course. Please make sure to **install the [git software](https://git-scm.com/download/) on your laptop** before the course. You shouldn't need administrator rights.
 
-git Bash
+In the Windows instalation wizard accept all the default settings **except for the default text editor**. If you are not familiar with any of the editors **choose Notepad++**. 
+
+## Very important: Test the instalation
+
+1. Start the command line. In Windows this is done by starting "git Bash or "git CMD" from the start menu. In macOS and linux just start the terminal.
+
+2. Issue the command `git --version`. If git is working correctly you should see something like this
+`git version x.y.z`
+where x.y.z. is the version you installed.
+
+3. Test that the your editor of choice is correctly setup to work with git by running the follwoing test on the command line (copy+paste).
+
+```
+mkdir deleteme
+cd  deleteme
+git init
+touch temp
+git add temp
+git commit
+```
+
+This should bring up your editor.
+
+To change the associated editor for several operting systems please see the [following instructions](https://help.github.com/en/articles/associating-text-editors-with-git).
+
+## Optional software: GitHub Desktop
 
 The course will focus on using git commands from the command line. We will also demonstrate how to use [GitHub Desktop](https://desktop.github.com/), which is a graphical user interface specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only). Install this package if you think that you might prefer to use a GUI after the course.
 
 If you are an RStudio user it is possible to do basic git operations from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
 
 
-## Create a GitHub Account
-
-Create a [free account](https://github.com/pricing) on GitHub. This will allow you to create private or public repositories of your own code.
 
 
 ## WiFi access
