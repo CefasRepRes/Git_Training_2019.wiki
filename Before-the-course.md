@@ -13,6 +13,7 @@ You will need to bring a laptop to the Git training course. Please make sure to 
 ### IMPORTANT: 
 In the Windows instalation wizard accept all the default settings **except for the default text editor**. If you are not familiar with any of the editors **choose Notepad++**. 
 
+
 ## III - Test the instalation
 
 1. Start the command line. In Windows this is done by starting "git Bash or "git CMD" from the start menu. In macOS and linux just start the terminal.
@@ -35,7 +36,6 @@ git commit
 This should bring up your editor.
 
 To change the associated editor for several operting systems please see the [following instructions](https://help.github.com/en/articles/associating-text-editors-with-git).
-
 
 ## IV - WiFi access
 
