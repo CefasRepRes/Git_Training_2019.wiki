@@ -11,3 +11,4 @@ git <command> --help
 
 A graphical summary of key commands is shown below: 
 
+![Git_staging_commands.png](https://github.com/CefasRepRes/Git_Training_2019/blob/master/Git_staging_commands.png)
