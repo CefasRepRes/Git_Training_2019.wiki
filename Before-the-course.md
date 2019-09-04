@@ -42,7 +42,7 @@ To change the associated editor for several operting systems please see the [fol
 If you don't have an eduroam account to access the WiFi at the UEA, then as an alternative it is better to create an account with [Sky WiFi](https://service.thecloud.net/) which is also available on campus. The SSID is "_The Cloud".
 
 
-## VI - Bring code/projects you want to track
+## V - Bring code/projects you want to track
 
 In the last session of the day we will be challenging the students to organise some of their existing code into a repository and to put it online on a GitHub repository. Think ahead of what will be your first repository!
 
