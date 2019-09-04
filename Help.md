@@ -13,4 +13,7 @@ A graphical summary of key commands is shown below:
 
 ![Git_staging_commands_full.png](https://github.com/CefasRepRes/Git_Training_2019/blob/master/Git_staging_commands_full.png)
 
-For members of [CefasRepRes](https://www.github.com/CefasRepRes), further help relating to the organisation can be found within the [Cefas Guides](https://www.github.com/CefasRepRes/cefas-guides/).
+## Cefas Help
+
+For members of [CefasRepRes](https://www.github.com/CefasRepRes), further help relating to use of GitHub wihtin the organisation can be found in the [Cefas Guides](https://www.github.com/CefasRepRes/cefas-guides/).
+
