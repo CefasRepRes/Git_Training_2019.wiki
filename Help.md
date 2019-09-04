@@ -12,3 +12,5 @@ git <command> --help
 A graphical summary of key commands is shown below: 
 
 ![Git_staging_commands_full.png](https://github.com/CefasRepRes/Git_Training_2019/blob/master/Git_staging_commands_full.png)
+
+For members of [CefasRepRes](www.github.com/CefasRepRes), further GitHub help can be found within the [Cefas Guides](www.github.com/CefasRepRes/cefas-guides/).
