@@ -8,3 +8,6 @@ To open documentation on any git command, from the command line use:
 ```
 git <command> --help
 ```
+
+A graphical summary of key commands is shown below: 
+
