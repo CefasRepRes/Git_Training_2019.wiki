@@ -1,4 +1,4 @@
-The course will run from 10:00 -16:00, however the room should be available from 9:00 on the day. 
+The course will run from 9:30 -16:00, however the room should be available from 9:00 on the day. 
 
 Lunch will not be provided, so please plan to bring or buy your own on the day.
 
@@ -6,8 +6,12 @@ Lunch will not be provided, so please plan to bring or buy your own on the day.
 
 Each session will have a combination of presentations and practical exercises. 
 
-* 9:30-10:00 – Available for setup/troubleshooting IT issues 
+* 9:00-9:30 - Room available for set up
   * For Cefas attendees, ensure you have access to eduroam or the cloud 
+
+* **9:30-10:00 – [Installation and Introduction to Command Line]()** 
+  * Testing installation
+  * Introduction to command line basics
 
 * **10:00-11:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/bfp48qa735g4c44/Introduction_GitHub_1.pptx?dl=0)** 
   * Why use version control, what is Git/GitHub? 
