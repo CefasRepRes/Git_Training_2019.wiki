@@ -10,6 +10,7 @@ If you don't yet have one, create a [free account](https://github.com/pricing) o
 
 You will need to bring a laptop to the Git training course. Please make sure to **install the [git software](https://git-scm.com/download/) on your laptop** before the course. You shouldn't need administrator rights.
 
+### IMPORTANT: 
 In the Windows instalation wizard accept all the default settings **except for the default text editor**. If you are not familiar with any of the editors **choose Notepad++**. 
 
 ## III - Test the instalation
