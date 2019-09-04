@@ -9,7 +9,7 @@ Each session will have a combination of presentations and practical exercises.
 * 9:00-9:30 - Room available for set up
   * For Cefas attendees, ensure you have access to eduroam or the cloud 
 
-* **9:30-10:00 – [Installation and Introduction to Command Line]()** 
+* **9:30-10:00 – [Installation and Introduction to Command Line](Before-the-Course)** 
   * Testing installation
   * Introduction to command line basics
 
