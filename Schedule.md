@@ -1,10 +1,10 @@
 The course will run from 9:30 -16:00, however the room should be available from 9:00 on the day. 
 
-Lunch will not be provided, so please plan to bring or buy your own on the day.
+*Lunch will not be provided, so please plan to bring or buy your own on the day.*
 
 ## Outline of the day
 
-Each session will have a combination of presentations and practical exercises. 
+Each session will have a combination of presentations and practical exercises. Please note that exact timings of breaks may vary on the day. 
 
 * 9:00-9:30 - Room available for set up
   * For Cefas attendees, ensure you have access to eduroam or the cloud 
