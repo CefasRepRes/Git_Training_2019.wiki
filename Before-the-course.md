@@ -49,6 +49,8 @@ In the last session of the day we will be challenging the students to organise s
 
 ## Optional software: GitHub Desktop
 
-The course will focus on using git commands from the command line. We will also demonstrate how to use [GitHub Desktop](https://desktop.github.com/), which is a graphical user interface specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only). Install this package if you think that you might prefer to use a GUI after the course.
+The course will focus on using git commands from the command line. However, if you think that you might prefer to use a GUI after the course, there are a couple of options to consider. 
 
-If you are an RStudio user it is possible to do basic git operations from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
+[GitHub Desktop](https://desktop.github.com/) is a graphical user interface (GUI) specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only). We will provide some introductory notes on how to use  this for your workflow. 
+
+If you are an RStudio user it is also possible to do basic git operations from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
