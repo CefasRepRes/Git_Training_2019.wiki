@@ -22,7 +22,13 @@ In the Windows instalation wizard accept all the default settings **except for t
 `git version x.y.z`
 where x.y.z. is the version you installed.
 
-3. Test that the your editor of choice is correctly setup to work with git by running the follwoing test on the command line (copy+paste).
+3. Provide git with your GitHub username and password (copy+paste, replacing with your own details): 
+```
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com 
+```
+
+4. Test that the your editor of choice is correctly setup to work with git by running the following test on the command line (copy+paste).
 
 ```
 mkdir deleteme
@@ -32,6 +38,8 @@ touch temp
 git add temp
 git commit
 ```
+
+Note: if you haven't completed step 3 above, the commit step might fail. 
 
 This should bring up your editor.
 
