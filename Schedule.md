@@ -37,3 +37,5 @@ Each session will have a combination of presentations and practical exercises. P
 * **15:00-16:00: Personal practice/ Q&A** 
   * Test all the above with your own projects.
   * Chance to ask any specific questions you might have? 
+
+Please remember to [send us your feedback](https://forms.gle/HmbiausYrRMGbg3m8) at the end of the day!
